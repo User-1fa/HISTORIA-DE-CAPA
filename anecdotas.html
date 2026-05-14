@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Anécdotas - Grupo 625</title>
+    <style>
+        /* Configuraciones generales con un azul más calmado */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #2980b9; /* Azul calmado/relajante */
+            color: white;
+            text-align: center;
+        }
+
+        /* --- ENCABEZADO --- */
+        .encabezado {
+            background-color: #1a252f; /* Azul noche muy oscuro para contraste */
+            padding: 30px 20px 10px 20px;
+        }
+
+        .titulo-con-logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .logo-img {
+            width: 70px;
+            height: auto;
+            border-radius: 50%;
+            background-color: white;
+            padding: 5px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        hr {
+            border: 0;
+            height: 3px;
+            background-color: white;
+            width: 80%;
+            margin: 15px auto;
+        }
+
+        /* Cuadrito de Salvadas Históricas */
+        .cuadro-salvadas {
+            background-color: #e74c3c; /* Un rojo/naranja suave para que resalte */
+            color: white;
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.3);
+            text-transform: uppercase;
+        }
+
+        /* --- GALERÍA DE ANÉCDOTAS (GRID) --- */
+        .contenedor-galeria {
+            display: grid;
+            /* Crea columnas que se adaptan al tamaño de la pantalla */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 50px 50px 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Estilo de cada "Tarjeta" (Foto + Texto) */
+        .tarjeta-anecdota {
+            background-color: #1a252f;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 6px 12px rgba(0,0,0,0.3);
+            border: 2px solid white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Estilo para las imágenes para que todas midan lo mismo */
+        .tarjeta-anecdota img {
+            width: 100%;
+            height: 250px; /* Altura fija para que se vea ordenado */
+            object-fit: cover; /* Evita que la foto se deforme */
+            border-bottom: 3px solid #e74c3c; /* Pequeña línea de adorno */
+        }
+
+        /* El espacio blanco para que escribas */
+        .espacio-blanco {
+            background-color: white;
+            color: black;
+            padding: 15px;
+            flex-grow: 1; /* Hace que el área blanca llene el espacio restante */
+            text-align: left;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .espacio-blanco p {
+            margin: 0;
+            color: #555;
+            font-style: italic;
+        }
+
+        /* Botón de regreso */
+        .boton-volver {
+            display: inline-block;
+            background-color: #1a252f;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            margin: 20px;
+            border: 2px solid white;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        footer {
+            padding-bottom: 30px;
+            font-size: 14px;
+            color: #dcdcdc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="encabezado">
+        <div class="titulo-con-logo">
+            <img src="Captura de pantalla 2026-05-13 195609.png" alt="Logo TICs" class="logo-img">
+            <h1>Anécdotas</h1>
+        </div>
+        <hr>
+        <div class="cuadro-salvadas">
+            Salvadas Históricas
+        </div>
+    </div>
+
+    <div>
+        <a href="index.html" class="boton-volver">← Volver al Inicio</a>
+    </div>
+
+<div class="contenedor-galeria">
+
+        <div class="tarjeta-anecdota">
+            <img src="tics activado.jpeg" alt="TICs Activado">
+            <div class="espacio-blanco">
+              <p>Todos los pizzeros reunidos en una foto Para recordar cada momento&nbsp;&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="cesar cholo.jpeg" alt="César Cholo">
+            <div class="espacio-blanco">
+              <p>Cuando César Se dedicaba A robar Los bancos Del bienestar&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="cesar roba puntos.jpeg" alt="César roba puntos">
+            <div class="espacio-blanco">
+              <p>Undigero ayudando a un profe Lo que no sabía es que nos poníamos 10 a todos&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="cris en esatdo loco.jpeg" alt="Cris en estado loco">
+            <div class="espacio-blanco">
+              <p>&nbsp;Una Navidad más bien cerca es una Navidad y saliendo de vacaciones Con cada momento Y pasando Bonitos situaciones y claramente con mi compañero Chris que aparecía que traía adrenalina&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="cris mecanico.jpeg" alt="Cris mecánico">
+            <div class="espacio-blanco">
+              <p>Chris se convirtió por 05 segundos mecánico electricista y arreglador de PC gamers&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="david ligando .jpeg" alt="David ligando">
+            <div class="espacio-blanco">
+              <p>En cuestión David estaba ligando Y casi lo logra Y lo festejamos&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="david XD.jpeg" alt="David XD">
+            <div class="espacio-blanco">
+              <p>Es en el pobre Estado que dejó Python a David Y así quedo llorar lo recordamos ¿Quién pasa descanse&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="desayuno.jpeg" alt="Desayuno">
+            <div class="espacio-blanco">
+              <p>Aquí teníamos una pequeña comida alias yo no puedo comer nada Tristemente&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="el grincho.jpeg" alt="El Grincho">
+            <div class="espacio-blanco">
+              <p>Aguirremos los ficeros reunidos con el grincho porque se robó los bails Y con Santa Claus porque nos vino a salvar Y yo cargando el grincho&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="cavesa alien.jpeg" alt="Cabeza alien">
+            <div class="espacio-blanco">
+              <p>¿Cómo olvidar cuando un Ali nos ayudó a quebrar la piñata&nbsp;</p>
+            </div>
+        </div>
+
+        <div class="tarjeta-anecdota">
+            <img src="angel uwu.jpeg" alt="Angel UWU">&nbsp;&nbsp;
+            <div class="espacio-blanco">
+              <p>En ese Estado mi compañero se pasó de Onichan y me pidió una foto y yo se la hice&nbsp;</p>
+            </div>
+        </div>
+
+    </div>
+
+<footer>
+        <p>Proyecto de Informática - Grupo 625 - Generación 2026</p>
+    </footer>
+
+</body>
+</html>
